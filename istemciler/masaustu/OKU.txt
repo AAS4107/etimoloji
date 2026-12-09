@@ -1,0 +1,17 @@
+ETİMOKART — MASAÜSTÜ (Tkinter) — YENİ SUNUCUYA BAĞLI
+
+Çalıştırma
+  Ubuntu/Debian : sudo apt install python3-tk    sonra   python3 etimokart.py
+  Windows       : python.org'dan Python kur (Tcl/Tk seçili gelir)   sonra   py etimokart.py
+  macOS         : python.org'dan Python kur    sonra   python3 etimokart.py
+
+Sunucu adresi
+  Varsayılan: https://api.etimokart.com.tr
+  Değiştirmek için:  ETIMOKART_API=https://senin-alan-adin.com python3 etimokart.py
+  (Windows: set ETIMOKART_API=https://senin-alan-adin.com  ve ardından  py etimokart.py)
+
+Neler var: giriş/kayıt, oyun (ipucu, cevabı göster), özet, mağaza, sıralama tablosu,
+arkadaşlar, canlı kapışma, hesabım (hesap silme), koyu/açık görünüm.
+Puan ve altın sunucuda hesaplanır; bu program yalnızca tahmin gönderir.
+Oturum anahtarı ~/.etimokart/ayar.json içinde tutulur, şifre hiçbir yerde saklanmaz.
+Not: Tkinter denetimi gerçek pencere olmadan, sahte bir Tkinter ile yapıldı; bir sorun görürsen bana yaz.

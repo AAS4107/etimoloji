@@ -1,0 +1,22 @@
+[2026-12-08 07:44:18] İstek hatası: POST /api/admin/item
+Traceback (most recent call last):
+  File "/home/claude/work/src/Etimokart/server/tests/../etimokart_server.py", line 1768, in _handle
+    self._send(200, fn(ctx))
+                    ~~^^^^^
+  File "/home/claude/work/src/Etimokart/server/tests/../etimokart_server.py", line 736, in h_admin_item
+    key, idx, it = found
+    ^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 2)
+
+
+[2026-12-08 07:44:36] İstek hatası: POST /api/admin/item
+Traceback (most recent call last):
+  File "/home/claude/work/src/Etimokart/server/tests/../etimokart_server.py", line 1768, in _handle
+    self._send(200, fn(ctx))
+                    ~~^^^^^
+  File "/home/claude/work/src/Etimokart/server/tests/../etimokart_server.py", line 736, in h_admin_item
+    key, idx, it = found
+    ^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 2)
+
+

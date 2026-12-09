@@ -1,0 +1,674 @@
+{
+ "easy": [
+  "alma -> almıla -> elma",
+  "araq -> araqı -> rakı",
+  "erük -> erik",
+  "harta -> harita",
+  "hurtum -> hortum",
+  "ışk -> aşk",
+  "karl -> kral",
+  "merd -> mert",
+  "mudir -> müdür",
+  "musiki -> müzik",
+  "ol -> olu -> o",
+  "sub -> suv -> su",
+  "tėmür -> demür -> demir",
+  "tėve -> tewe -> deve",
+  "tėzek -> dezek -> tezek",
+  "tür -> tüp -> dip",
+  "tüfäk -> tüfekq -> tüfek",
+  "ümüt -> umutq -> umut",
+  "vaqıt -> vaqıtı -> vakit",
+  "yaġmura -> yaġmur -> yağmur",
+  "yaŋġır -> yaġmur -> yağmur",
+  "yaŋġır -> yaġmır -> yağmur",
+  "yeğin -> yeġen -> yeğen",
+  "yėne -> yėne-de -> yine",
+  "yėrçi -> yėrçisi -> rehber",
+  "yumsaq -> yumşaq -> yumuşak",
+  "atı -> at",
+  "suv -> su",
+  "kün -> gün",
+  "ayı -> ay",
+  "yir -> yer",
+  "kel -> geli -> gel",
+  "bar -> varı -> var",
+  "taz -> taze -> taze",
+  "köl -> göl",
+  "taġ -> dağ",
+  "taşı -> taş",
+  "otu -> ot",
+  "yazi -> yaz",
+  "küz -> güz",
+  "tanı -> tan",
+  "eti -> et",
+  "kanı -> kan",
+  "köz -> göz",
+  "başı -> baş",
+  "kolu -> kol",
+  "til -> dili -> dil",
+  "külü -> kül",
+  "yılı -> yıl",
+  "ünü -> ün",
+  "eri -> er",
+  "usu -> us",
+  "açu -> aç",
+  "toku -> tok",
+  "yoku -> yok",
+  "san -> sanı -> sayı",
+  "kulu -> kul",
+  "yolu -> yol",
+  "tuttu -> tut",
+  "iti -> it",
+  "kep -> kip",
+  "kökü -> kök",
+  "yayı -> yay",
+  "oku -> ok",
+  "kuru -> kur",
+  "sar -> sarı -> sarı",
+  "yaşı -> yaş",
+  "boşu -> boş",
+  "akı -> ak",
+  "qara -> kara",
+  "yalı -> yal",
+  "beli -> bel",
+  "dizi -> diz",
+  "dişi -> diş",
+  "eli -> el",
+  "bot -> boyu -> boy",
+  "bör -> börü -> kurt",
+  "tun -> tün -> gece",
+  "tar -> dar",
+  "kezi -> kez",
+  "özü -> öz",
+  "adı -> ad",
+  "oġul -> oğul",
+  "qız -> kız",
+  "atası -> ata",
+  "anası -> ana",
+  "kürük -> kuruk -> kuru",
+  "tazi -> tazı",
+  "sarġı -> sarğı -> sargı",
+  "borçu -> borç",
+  "börkü -> börk",
+  "balı -> bal",
+  "yaġ -> yağı -> yağ",
+  "tuzu -> tuz",
+  "kurdu -> kurt",
+  "tilki -> tilki",
+  "buka -> boğa",
+  "siçan -> fare",
+  "sıçġan -> sıçgan -> sıçan"
+ ],
+ "medium": [
+  "adaq -> ayaq -> ayak",
+  "aduq -> adıq -> ayı",
+  "aġruq -> aġırq -> ağır",
+  "aqça -> aqçag -> akçe",
+  "arsılan -> arslan -> aslan",
+  "baldu -> baltaq -> balta",
+  "biççek -> biçek -> bıçak",
+  "bodun -> budun -> boy",
+  "böke -> büke -> bük",
+  "bunçuq -> boncoq -> boncuk",
+  "ebgü -> edgü -> iyi",
+  "ėveng -> iven -> ivme",
+  "yığaç -> ıġaç -> ağaç",
+  "ıruq -> ıraq -> ırak",
+  "ısıġ -> ısığ -> sıcak",
+  "imçik -> emçik -> emcik",
+  "kėçig -> geçik -> geçit",
+  "kėçö -> gėçe -> gece",
+  "kėlin -> gėlin -> gelin",
+  "kölek -> kölge -> gölge",
+  "körklü -> görklü -> görkemli",
+  "köstüg -> köstek -> köstebek",
+  "közel -> gözel -> güzel",
+  "övey -> üveyi -> üvey",
+  "örkeç -> örgüç -> hörgüç",
+  "ötüg -> ötük -> öğüt",
+  "qapuġ -> qapıv -> kapı",
+  "qolaç -> qulaç -> kulaç",
+  "qorqınç -> qorqunç -> korkunç",
+  "sarıġ -> sarıq -> sarı",
+  "sura -> sıra -> sıra",
+  "taşra -> dışra -> dışarı",
+  "tavor -> tavar -> davar",
+  "tayuq -> dayıq -> dayı",
+  "tėġirmän -> teġirmen -> değirmen",
+  "tıl -> tılaq -> dil",
+  "tımur -> demür -> demir",
+  "tirneq -> tırnaq -> tırnak",
+  "töret -> törü -> töre",
+  "toġra -> doġru -> doğru",
+  "toqum -> taqım -> takım",
+  "tozaq -> tuzaq -> tuzak",
+  "tulaq -> tula -> dul",
+  "tutun -> tutung -> tütün",
+  "ücün -> üçün -> için",
+  "üzengü -> üzengige -> üzengi",
+  "yabaġu -> yapaġı -> yapağı",
+  "yalaŋ -> yalaŋuz -> yalın",
+  "yėlke -> yėlek -> yele",
+  "yincü -> yinci -> inci",
+  "yir -> yiri -> yer",
+  "yonı -> yontı -> yontu",
+  "yort -> yortu -> yurt",
+  "yusıf -> yusufi -> yusuf",
+  "künel -> günel -> gün",
+  "bölügü -> bölük",
+  "tözük -> tözügü -> töz",
+  "etig -> etiği -> etik",
+  "bilig -> biliği -> bilgi",
+  "qurug -> kurug -> kuru",
+  "turuġ -> turuġ -> durak",
+  "boduŋ -> bodun -> budun",
+  "küçlüg -> güçlüg -> güçlü",
+  "ögüt -> öğütü -> öğüt",
+  "sanıç -> sanıçı -> sancı",
+  "urug -> uruğu -> uruk",
+  "yerliğ -> yerliği -> yerli",
+  "kürlüg -> kürlügü -> türlü",
+  "köngül -> gönül -> gönül",
+  "yüreği -> yürek",
+  "kökün -> köküne -> kök",
+  "bögri -> böğrü -> böğür",
+  "saçıġ -> saçıgı -> saçak",
+  "tamur -> tamuru -> damar",
+  "kudruk -> kudruku -> kuyruk",
+  "köklüg -> köklü",
+  "tamuġ -> tamuğu -> cehennem",
+  "uçmaġ -> uçmağı -> cennet",
+  "qanun -> kanun",
+  "bütün -> bütün",
+  "yaşıl -> yeşili -> yeşil",
+  "kızıli -> kızıl",
+  "sağıl -> sağılı -> sağ",
+  "bozul -> bozulu -> boz",
+  "yaprağı -> yaprak",
+  "toprağı -> toprak",
+  "yasağı -> yasak",
+  "kölük -> kölügü -> yük",
+  "birliği -> birlik",
+  "barlık -> varlığı -> varlık",
+  "yokluğu -> yokluk",
+  "tüzük -> tüzügü -> tüz",
+  "ötrü -> ötrüsü -> ötürü",
+  "birle -> birilesi -> ile",
+  "egerü -> eğerü -> eğer",
+  "qayırmak -> kayırmak",
+  "tazıġ -> tazığı -> tazı",
+  "sevinci -> sevinç",
+  "kılıncı -> kılınç",
+  "başlaju -> başla",
+  "könel -> göner -> göner",
+  "tüşe -> düşe -> düş",
+  "sağun -> sağunu -> hekim",
+  "qadam -> kadam -> adım",
+  "yağmuru -> yağmur",
+  "boranı -> boran",
+  "koyunu -> koyun"
+ ],
+ "hard": [
+  "Batırak -> batrak -> badrak -> barak",
+  "Batmul -> bitmul -> bibli -> biber",
+  "Emrüd -> amrud -> armud -> armut",
+  "Kanun -> odçak -> ocak",
+  "Kaplubaka -> kaplubağa -> kaplumbağa",
+  "qaŋġı -> qanı -> hangi",
+  "qarlaġuç -> qarlangıç -> kırlangıç",
+  "qoŋuz -> doŋuz -> domuz",
+  "qumursqa -> qurmısqa -> karınca",
+  "saqızqaq -> sakızcak -> saksağan",
+  "simäk -> simek -> kemik",
+  "süçüg -> süçü -> şarap",
+  "sünük -> süngük -> kemruk -> kemik",
+  "sünüg -> sünü -> mızrak",
+  "Tavışgan -> tabışgan -> tavuşan -> dovşan -> tavşan",
+  "töpö -> tepeq -> tepe",
+  "tuq -> toq -> tok",
+  "uçra -> ucur -> ucuz",
+  "utuz -> otuzq -> otuz",
+  "Vurça -> furça -> fırça",
+  "yeber -> yaperi -> yaper",
+  "yėk -> yėki -> şeytan",
+  "yėg -> yėk -> yeğ",
+  "qaġan -> kagan -> kağan",
+  "teŋri -> tengri -> tanrı",
+  "qutluġ -> kutlug -> kutlu",
+  "kültigin -> kültigin",
+  "bilgey -> bilge",
+  "törü -> törüg -> töre",
+  "bodun -> bodunug -> budun",
+  "sübaşı -> sübaşısı -> subaşı",
+  "altun -> altunu -> altın",
+  "kümüş -> küpüş -> gümüş",
+  "baqır -> bakır -> bakır",
+  "temür -> temürü -> demir",
+  "oġlan -> oġlani -> oğlan",
+  "qızıl -> qızılu -> kızıl",
+  "kara -> karasu -> karasu",
+  "akarsuyu -> akarsu",
+  "yalçıq -> yalçık -> yalçın",
+  "böğrü -> böğrül -> böğür",
+  "qurultay -> kurultay",
+  "tigin -> tegin",
+  "atamanı -> ataman",
+  "baksısı -> baksı",
+  "kam -> kamı -> şaman",
+  "oçag -> ocag -> ocak",
+  "otlug -> otlugu -> ocak",
+  "süngü -> süngüsü -> mızrak",
+  "qalkan -> kalkan -> kalkan",
+  "buzulu -> buzul"
+ ],
+ "ranks": [
+  [
+   0,
+   "Çırak Dilbilimci"
+  ],
+  [
+   500,
+   "Kelime Meraklısı"
+  ],
+  [
+   1500,
+   "Köken Avcısı"
+  ],
+  [
+   3000,
+   "Dil Bilgini"
+  ],
+  [
+   6000,
+   "Etimolog"
+  ],
+  [
+   10000,
+   "Kelime Ustası"
+  ],
+  [
+   20000,
+   "Dil Efsanesi"
+  ]
+ ],
+ "lives": {
+  "kolay": 10,
+  "orta": 5,
+  "zor": 3
+ },
+ "wrong_penalty": {
+  "kolay": 0,
+  "orta": 5,
+  "zor": 10
+ },
+ "points": {
+  "correct": 100,
+  "hint": 25,
+  "reveal": 50
+ },
+ "shop": [
+  {
+   "key": "avatar",
+   "title": "Resim",
+   "items": [
+    {
+     "id": "av_free",
+     "name": "Çırak Dilbilimci",
+     "price": 0,
+     "desc": "Ücretsiz başlangıç simgesi",
+     "tint": "#7f8c8d"
+    },
+    {
+     "id": "av_pulse",
+     "name": "Altın Tamga",
+     "price": 30,
+     "desc": "Altın güç halkası",
+     "tint": "#f1c40f"
+    },
+    {
+     "id": "av_heart",
+     "name": "Atan Kalp",
+     "price": 45,
+     "desc": "Kırmızı kalp simgesi",
+     "tint": "#e74c3c"
+    },
+    {
+     "id": "av_gear",
+     "name": "Zaman Çarkı",
+     "price": 60,
+     "desc": "Kadim bilgelik dişlisi",
+     "tint": "#95a5a6"
+    },
+    {
+     "id": "av_moon",
+     "name": "Ay Işığı",
+     "price": 80,
+     "desc": "Gece gökyüzü hilali",
+     "tint": "#a29bfe"
+    },
+    {
+     "id": "av_orbit",
+     "name": "Işık Yörüngesi",
+     "price": 100,
+     "desc": "Işıktan küçük taneler",
+     "tint": "#00cec9"
+    },
+    {
+     "id": "av_wave",
+     "name": "Okyanus Dalgası",
+     "price": 125,
+     "desc": "Masmavi sular",
+     "tint": "#0984e3"
+    },
+    {
+     "id": "av_flame",
+     "name": "Kor Alev",
+     "price": 140,
+     "desc": "Titreşen alev",
+     "tint": "#e67e22"
+    },
+    {
+     "id": "av_galaxy",
+     "name": "Anka Alevi",
+     "price": 160,
+     "desc": "Gökkuşağı ışıltısı",
+     "tint": "rainbow"
+    },
+    {
+     "id": "av_crown",
+     "name": "Altın Taç",
+     "price": 220,
+     "desc": "Hakan tacı",
+     "tint": "#fdcb6e"
+    }
+   ]
+  },
+  {
+   "key": "bg",
+   "title": "Arka Resim",
+   "items": [
+    {
+     "id": "bg_free",
+     "name": "Sade Parşömen",
+     "price": 0,
+     "desc": "Ücretsiz sade görünüm",
+     "tint": null
+    },
+    {
+     "id": "bg_fireflies",
+     "name": "Orman Ateş Böcekleri",
+     "price": 40,
+     "desc": "Koyu orman yeşili",
+     "tint": "#10241a"
+    },
+    {
+     "id": "bg_snow",
+     "name": "Kar Taneleri",
+     "price": 55,
+     "desc": "Soğuk kış mavisi",
+     "tint": "#16222f"
+    },
+    {
+     "id": "bg_golddust",
+     "name": "Altın Parşömen Tozu",
+     "price": 80,
+     "desc": "Sıcak kahverengi",
+     "tint": "#2b2113"
+    },
+    {
+     "id": "bg_rain",
+     "name": "Yağmur Damlaları",
+     "price": 95,
+     "desc": "Gri yağmur bulutu",
+     "tint": "#1d2329"
+    },
+    {
+     "id": "bg_matrix",
+     "name": "Göktürk Yazısı Akışı",
+     "price": 120,
+     "desc": "Derin yeşil siyah",
+     "tint": "#07160c"
+    },
+    {
+     "id": "bg_embers",
+     "name": "Volkan Közleri",
+     "price": 140,
+     "desc": "Kızıl koyu ton",
+     "tint": "#2a130d"
+    },
+    {
+     "id": "bg_sakura",
+     "name": "Japon Kiraz Çiçekleri",
+     "price": 160,
+     "desc": "Koyu pembe",
+     "tint": "#2b1722"
+    },
+    {
+     "id": "bg_leaves",
+     "name": "Sonbahar Yaprakları",
+     "price": 185,
+     "desc": "Paslı turuncu",
+     "tint": "#2c1a0e"
+    },
+    {
+     "id": "bg_cyberpunk",
+     "name": "Mor Gece Işığı",
+     "price": 210,
+     "desc": "Mor ışıklı gece",
+     "tint": "#190d2a"
+    },
+    {
+     "id": "bg_confetti",
+     "name": "Renkli Kâğıt Şenliği",
+     "price": 240,
+     "desc": "Eflatun şenlik",
+     "tint": "#26122f"
+    },
+    {
+     "id": "bg_bubbles",
+     "name": "Derin Okyanus",
+     "price": 270,
+     "desc": "Okyanus mavisi",
+     "tint": "#0a1f33"
+    },
+    {
+     "id": "bg_aurora",
+     "name": "Kuzey Işıkları",
+     "price": 310,
+     "desc": "Yeşil-mavi gökyüzü",
+     "tint": "#0b2a2a"
+    },
+    {
+     "id": "bg_hearts",
+     "name": "Kalp Yağmuru",
+     "price": 330,
+     "desc": "Bordo tutku",
+     "tint": "#2e0f1a"
+    },
+    {
+     "id": "bg_starfield",
+     "name": "Evren Yıldız Geçidi",
+     "price": 350,
+     "desc": "Uzay laciverti",
+     "tint": "#080b1f"
+    }
+   ]
+  },
+  {
+   "key": "frame",
+   "title": "Çerçeve",
+   "items": [
+    {
+     "id": "fr_free",
+     "name": "Sade Oluk",
+     "price": 0,
+     "desc": "Sade kart çerçevesi",
+     "tint": null
+    },
+    {
+     "id": "fr_gold",
+     "name": "Altın Çerçeve",
+     "price": 50,
+     "desc": "Parlak altın kenarlık",
+     "tint": "#f1c40f"
+    },
+    {
+     "id": "fr_emerald",
+     "name": "Zümrüt Yeşili",
+     "price": 70,
+     "desc": "Ferah yeşil kenarlık",
+     "tint": "#2ecc71"
+    },
+    {
+     "id": "fr_ruby",
+     "name": "Yakut Kırmızısı",
+     "price": 90,
+     "desc": "Canlı kırmızı kenarlık",
+     "tint": "#e74c3c"
+    },
+    {
+     "id": "fr_sapphire",
+     "name": "Safir Mavisi",
+     "price": 110,
+     "desc": "Derin mavi kenarlık",
+     "tint": "#3498db"
+    },
+    {
+     "id": "fr_amethyst",
+     "name": "Ametist Moru",
+     "price": 130,
+     "desc": "Asil mor kenarlık",
+     "tint": "#9b59b6"
+    },
+    {
+     "id": "fr_neon",
+     "name": "Parlak Camgöbeği",
+     "price": 160,
+     "desc": "Işıklı parlak kenarlık",
+     "tint": "#00e5ff"
+    },
+    {
+     "id": "fr_rainbow",
+     "name": "Gökkuşağı Çerçeve",
+     "price": 230,
+     "desc": "Renk değiştiren kenar",
+     "tint": "rainbow"
+    }
+   ]
+  },
+  {
+   "key": "wstyle",
+   "title": "Yazı",
+   "items": [
+    {
+     "id": "ws_free",
+     "name": "Sade",
+     "price": 0,
+     "desc": "Sade kelime yazısı",
+     "tint": null
+    },
+    {
+     "id": "ws_serif",
+     "name": "Zarif",
+     "price": 35,
+     "desc": "İtalik kelime yazısı",
+     "tint": null,
+     "italic": true
+    },
+    {
+     "id": "ws_mono",
+     "name": "Yazı Makinesi",
+     "price": 45,
+     "desc": "Eski yazı makinesi harfleri",
+     "tint": null,
+     "mono": true
+    },
+    {
+     "id": "ws_gold",
+     "name": "Altın Yazı",
+     "price": 60,
+     "desc": "Altın renkli kelime",
+     "tint": "#d4a017"
+    },
+    {
+     "id": "ws_cyan",
+     "name": "Buz Mavisi",
+     "price": 75,
+     "desc": "Serin camgöbeği yazı",
+     "tint": "#00acc1"
+    },
+    {
+     "id": "ws_pink",
+     "name": "Şeker Pembe",
+     "price": 90,
+     "desc": "Tatlı pembe yazı",
+     "tint": "#e84393"
+    },
+    {
+     "id": "ws_royal",
+     "name": "Hakan Moru",
+     "price": 110,
+     "desc": "Mor renkli italik",
+     "tint": "#8e44ad",
+     "italic": true
+    },
+    {
+     "id": "ws_rainbow",
+     "name": "Gökkuşağı Yazı",
+     "price": 170,
+     "desc": "Renk değiştiren kelime",
+     "tint": "rainbow"
+    }
+   ]
+  },
+  {
+   "key": "fx",
+   "title": "Etki",
+   "items": [
+    {
+     "id": "fx_none",
+     "name": "Etkisiz",
+     "price": 0,
+     "desc": "Doğru cevapta etki yok",
+     "tint": null
+    },
+    {
+     "id": "fx_confetti",
+     "name": "Renkli Kâğıt",
+     "price": 60,
+     "desc": "Doğru bilince renkli kâğıtlar",
+     "tint": "#e84393"
+    },
+    {
+     "id": "fx_stars",
+     "name": "Yıldız Yağmuru",
+     "price": 90,
+     "desc": "Doğru bilince yıldızlar",
+     "tint": "#f1c40f"
+    },
+    {
+     "id": "fx_hearts",
+     "name": "Kalp Yağmuru",
+     "price": 120,
+     "desc": "Doğru bilince kalpler",
+     "tint": "#e74c3c"
+    },
+    {
+     "id": "fx_coins",
+     "name": "Altın Yağmuru",
+     "price": 150,
+     "desc": "Doğru bilince altın paralar",
+     "tint": "#d4a017"
+    },
+    {
+     "id": "fx_fireworks",
+     "name": "Havai Fişek",
+     "price": 200,
+     "desc": "Doğru bilince havai fişek",
+     "tint": "#00e5ff"
+    }
+   ]
+  }
+ ]
+}

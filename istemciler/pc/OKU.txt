@@ -1,0 +1,15 @@
+ETIMOKART - PC (Windows)
+
+HIZLI YOL
+1) Python 3.11 veya 3.12 kur (python.org, "Add Python to PATH" kutusunu isaretle).
+2) calistir.bat dosyasina cift tikla. Ilk acilista gerekli paketleri kendisi kurar, sonra oyun acilir.
+
+TEK DOSYA .EXE ISTIYORSAN
+A) Windows bilgisayarda: exe_yap.bat dosyasina cift tikla; EXE dist\Etimokart.exe olarak olusur.
+B) GitHub ile (bilgisayarda Python gerekmez): tum Etimokart klasorunu GitHub'a yukle -> Actions -> "Windows EXE ve Kurulum derle" -> Run workflow.
+   Bitince Artifacts'tan EXE ve Etimokart-Kurulum.exe dosyalarini indir. (Denenmedi; hata verirse Actions'taki kirmizi adimin metnini gonder.)
+
+HESAP
+Hesabin, puanin ve arkadaslarin Raspberry Pi sunucusunda tutulur (api.py icindeki API_URL adresi).
+Giris anahtari %APPDATA%\etimokart klasorunde saklanir; sifren hicbir yerde saklanmaz.
+Eski surumlerin (Tkinter / Supabase) hesaplariyla birlesmez; yeniden kayit olman gerekir.
